@@ -1,0 +1,27 @@
+flowchart LR
+  subgraph N1["N1 · Punto de atención y clientes"]
+    A1["4 tablets Samsung Galaxy Tab A11+ (3 en uso + 1 de reserva)<br/>y navegadores de clientes (PC o celular)"]
+  end
+  subgraph N5["N5 · Dominio .com y certificado TLS"]
+    A5["Registro DNS + certificado gratuito (Let's Encrypt)"]
+  end
+  subgraph N2["N2 · VPS Vultr High Performance (2 vCPU, 4 GB, 100 GB)"]
+    A2["Apache 2.4 + PHP 8.x · API REST CoffeeCol<br/>~23 procesos PHP simultáneos"]
+    A3[".env fuera de la carpeta pública"]
+  end
+  subgraph N3["N3 · MariaDB 11.4 LTS (mismo VPS, solo red local)"]
+    A4[("Esquema coffeecol · ~13 GB iniciales")]
+  end
+  subgraph N4["N4 · Nube Google"]
+    A6["Firebase Authentication (plan gratuito, hasta 50.000 MAU)"]
+  end
+  subgraph N6["N6 · Copias automáticas del proveedor"]
+    A7["Copia diaria del VPS (2 copias retenidas) · RPO 24 h"]
+  end
+  A1 -- "HTTPS 443 · JSON" --> A2
+  A1 -- "HTTPS 443 · inicio de sesión" --> A6
+  A1 -. "resuelve nombre" .-> A5
+  A5 -. "apunta al VPS" .-> A2
+  A2 -- "TCP 3306 · PDO · localhost" --> A4
+  A2 -- "HTTPS 443 · verifica identidad" --> A6
+  A2 -- "instantánea diaria" --> A7
