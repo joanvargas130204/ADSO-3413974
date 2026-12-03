@@ -23,7 +23,7 @@ Parámetros de la variante A usados en todos los cálculos: 60 usuarios totales,
 | A3 Referentes | `03-execute/14-week/02-optional-activity/CoffeeCol_Normativa.docx` (normas internas) y RNF-016 y RNF-017 del SRS | Separé las reglas internas (sección 3 de A3) de la normatividad legal, que construí desde cero con fuentes oficiales |
 | A4 Licencias e inventario | `composer.json` y `composer.lock` del código de CoffeeCol del equipo (repositorio de @estiben08, consultado el 2026-12-03); SRS 3.1.3 (tecnologías) | Inventarié los 37 paquetes con su licencia y agregué la tabla de 11 componentes, las alertas y la decisión de licencia propia |
 | A5 Condiciones técnicas | RNF del SRS | Calculé cada parámetro con fórmula a partir de la variante A |
-| A6 Estimación económica | Los 10 módulos funcionales del SRS (sección 3.2) | Tomé cada módulo como ítem de esfuerzo y le puse tres puntos de horas, tarifa y costos recurrentes |
+| A6 Estimación económica | Los 10 módulos funcionales del SRS (sección 3.2) | Tomé cada módulo como ítem de esfuerzo (13 ítems con pruebas, despliegue y capacitación) y le puse tres puntos de horas, tarifa y costos recurrentes |
 
 ## 3. Qué ajusté o construí desde cero
 
@@ -34,7 +34,7 @@ Parámetros de la variante A usados en todos los cálculos: 60 usuarios totales,
 | A3 | Tabla de 6 referentes con enlace y fecha de consulta; correspondencia con ISO/IEC 25010 | Criterio C3: cuatro referentes obligatorios más opcionales |
 | A4 | 11 componentes con cantidad por fórmula, inventario de 37 dependencias, alerta de ciclo de vida de MariaDB 10.4 y decisión de licencia propia | Criterio C4. Cambio concreto frente al SRS: recomendar MariaDB 11.4 LTS en lugar de 10.4, porque 10.4 dejó de tener mantenimiento en junio de 2024 |
 | A5 | Nueve parámetros con fórmula o supuesto marcado | Criterio C5 |
-| A6 | Hoja de cálculo con 92 fórmulas vivas, método de tres puntos, rango de error y supuestos | Criterio C6 |
+| A6 | Hoja de cálculo con 95 fórmulas vivas, método de tres puntos, rango de error y supuestos | Criterio C6 |
 
 ## 4. Enlaces a los entregables
 
@@ -55,13 +55,13 @@ Parámetros de la variante A usados en todos los cálculos: 60 usuarios totales,
 | [P1] Referentes técnicos (4 o más) / incluyen Ley 1581 de 2012, Ley 23 de 1982, Decisión Andina 351 y un estándar | 6 / sí |
 | [P1] Componentes de licencias / dependencias inventariadas | 11 / 37 |
 | [P2] No aplica a este producto | — |
-| Mis hojas de cálculo usan fórmulas | sí (92 fórmulas; recalculadas sin errores) |
+| Mis hojas de cálculo usan fórmulas | sí (95 fórmulas; recalculadas sin errores) |
 
 ## 6. Historial de trabajo
 
 | Fecha | Qué hice ese día | Commits |
 |---|---|---|
-| 2026-12-03 | Leí la rúbrica, verifiqué normas, licencias y precios; construí A1 a A6 | `88f9c50`, `656e705` y el commit de A5, A6 y README |
+| 2026-12-03 | Leí la rúbrica, verifiqué normas, licencias y precios; construí A1 a A6; agregué el ítem E13 (capacitación) para que A6 y el presupuesto del Producto 2 sumen lo mismo | `88f9c50`, `656e705`, `2c45023` y el commit de coherencia con el Producto 2 |
 
 Regla: commits en al menos 2 días distintos entre la publicación de la guía (sábado 21 de noviembre de 2026) y la entrega, con un mínimo de 3 commits por producto.
 
@@ -88,7 +88,7 @@ Las normas se consultan en portales oficiales o de compilación del Estado; los 
 
 | Herramienta | Para qué la usé | Qué parte del producto | Cómo verifiqué el resultado |
 |---|---|---|---|
-| Claude (Anthropic) | Buscar y resumir normas, precios y licencias; redactar las fichas y tablas; generar la hoja de cálculo con fórmulas | A1 a A6 | Abrí cada fuente citada con su fecha; recalculé la hoja con LibreOffice (92 fórmulas, sin errores) y cotejé los totales con A4 y A5; revisé que las cifras de A2, A4, A5 y A6 coincidieran entre sí |
+| Claude (Anthropic) | Buscar y resumir normas, precios y licencias; redactar las fichas y tablas; generar la hoja de cálculo con fórmulas | A1 a A6 | Abrí cada fuente citada con su fecha; recalculé la hoja con LibreOffice (95 fórmulas, sin errores) y cotejé los totales con A4 y A5; revisé que las cifras de A2, A4, A5 y A6 coincidieran entre sí |
 
 ## 9. Declaración de autoría
 

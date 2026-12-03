@@ -20,7 +20,7 @@ Fecha de consulta de las fuentes: 2026-12-03. Cantidades calculadas con los par�
 
 **Total de licencias y suscripciones de software (filas 1 a 5, 8 a 11):** $0 en 12 y 36 meses. Los únicos costos recurrentes de este bloque son el hosting y el dominio (filas 6 y 7), que la hoja A6 cuenta en «Nube y operación».
 
-**Alerta de ciclo de vida (mantenibilidad):** MariaDB 10.4 dejó de recibir mantenimiento el 18 de junio de 2024; la serie 10.11 LTS se mantiene hasta febrero de 2028 y la 11.4 LTS hasta el 29 de mayo de 2029 (https://endoflife.ai/article-mariadb-eol.html, consulta 2026-12-03). Por eso la propuesta instala 11.4 LTS y reserva horas de migración y pruebas en el módulo E12 de A6. Para cubrir los 36 meses completos habría que pasar a una serie posterior antes de mayo de 2029; queda como tarea de mantenimiento del mes 30.
+**Alerta de ciclo de vida (mantenibilidad):** MariaDB 10.4 dejó de recibir mantenimiento el 18 de junio de 2024; la serie 10.11 LTS se mantiene hasta febrero de 2028 y la 11.4 LTS hasta el 29 de mayo de 2029 (https://endoflife.ai/article-mariadb-eol.html, consulta 2026-12-03). Por eso la propuesta instala 11.4 LTS y reserva horas de migración y pruebas en el ítem E12 de A6. Para cubrir los 36 meses completos habría que pasar a una serie posterior antes de mayo de 2029; queda como tarea de mantenimiento del mes 30.
 
 ## 2. Inventario de dependencias del código (Composer)
 
