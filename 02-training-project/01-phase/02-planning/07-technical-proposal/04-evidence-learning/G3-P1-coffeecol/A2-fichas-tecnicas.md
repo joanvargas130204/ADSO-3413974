@@ -25,7 +25,7 @@ Cuatro fichas: dos de software o servicio (la primera es el software propio) y d
 | Operación del carrito | < 200 | ms | Medición en la consola del navegador | RNF-002 | Subtotal y cantidad |
 | Cálculo del dashboard | ≤ 4,0 con 10.000 registros | s | Prueba con datos de prueba sembrados | RNF-003 | |
 | Peticiones por segundo | ≥ 50 sin pérdida de transacciones | req/s | Prueba de carga y revisión de pedidos creados | RNF-004 | Se estima 115 req/s (A5) |
-| Disponibilidad mensual | ≥ 99.0 | % | Monitor externo, reporte mensual | Variante A | Máx. 432 min de caída |
+| Disponibilidad mensual | ≥ 99,0 | % | Monitor externo, reporte mensual | Variante A | Máx. 432 min de caída |
 | Atomicidad de pedidos y canje de puntos | 100 | % de operaciones en transacción | Revisión de código y prueba de fallo a mitad de operación | RNF-009 | `beginTransaction` y `commit` |
 
 ---
@@ -45,7 +45,7 @@ Cuatro fichas: dos de software o servicio (la primera es el software propio) y d
 
 | Característica | Valor | Unidad | Método de verificación | Trazabilidad | Observación |
 |---|---|---|---|---|---|
-| Usuarios activos mensuales incluidos sin costo | ≥ 50.000 | usuarios | Página de precios del proveedor, consulta 2026-12-03 | Variante A | Uso previsto 0.12 % |
+| Usuarios activos mensuales incluidos sin costo | ≥ 50.000 | usuarios | Página de precios del proveedor, consulta 2026-12-03 | Variante A | Uso previsto 0,12 % |
 | Usuarios activos mensuales previstos | 60 | usuarios | Panel de autenticación del proveedor | Variante A | |
 | Costo mensual previsto | 0 | COP | Factura del proveedor | A6 | |
 | Tiempo de inicio de sesión | ≤ 2,0 (percentil 95) | s | Cronómetro en 50 inicios de sesión de prueba | RNF-001 | Sin contar la red del usuario |
@@ -72,12 +72,12 @@ Cuatro fichas: dos de software o servicio (la primera es el software propio) y d
 | Característica | Valor | Unidad | Método de verificación | Trazabilidad | Observación |
 |---|---|---|---|---|---|
 | Procesadores virtuales | ≥ 2 | vCPU | `nproc` en el servidor | A5 par. 2 y 3 | |
-| Memoria RAM | ≥ 4 | GiB | `free -h` | A5 par. 2 | Uso previsto 2.85 GiB |
-| Almacenamiento SSD o NVMe | ≥ 80 | GB | `df -h` | A5 par. 4 | Ocupación a 3 años ≈ 19.1 GB |
-| Transferencia mensual incluida | ≥ 3 | TB | Hoja de precios del proveedor | A5 par. 5 | Uso previsto 3.6 GB |
+| Memoria RAM | ≥ 4 | GiB | `free -h` | A5 par. 2 | Uso previsto 2,85 GiB |
+| Almacenamiento SSD o NVMe | ≥ 80 | GB | `df -h` | A5 par. 4 | Ocupación a 3 años ≈ 19,1 GB |
+| Transferencia mensual incluida | ≥ 3 | TB | Hoja de precios del proveedor | A5 par. 5 | Uso previsto 3,6 GB |
 | Copias automáticas | Diarias, ≥ 2 copias retenidas | copias | Panel del proveedor | A5 par. 8 | RPO 24 h |
 | Tiempo de restauración | ≤ 4 | h | Simulacro cronometrado | A5 par. 8 | RTO |
-| Disponibilidad mensual medida | ≥ 99.0 | % | Monitor externo | Variante A | |
+| Disponibilidad mensual medida | ≥ 99,0 | % | Monitor externo | Variante A | |
 | Cifrado en tránsito | TLS 1.2 o superior | versión | Prueba de configuración TLS | RNF-016 | Certificado gratuito |
 
 ---
