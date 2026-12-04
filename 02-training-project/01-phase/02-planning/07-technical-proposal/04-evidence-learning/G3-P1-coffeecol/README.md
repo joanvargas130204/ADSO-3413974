@@ -9,7 +9,7 @@
 | Ficha | 3413974 |
 | Variante del escenario asignada (A, B, C o D) | **A** (asumida: el instructor no asignó variante; la elegí por ajuste con el proyecto, una sola sede y 60 usuarios, y la declaro como supuesto del ejercicio) |
 | Caso de estudio (nombre del proyecto de mi fork) | CoffeeCol, tienda web de café especial del Huila |
-| Fecha de la última actualización | 2026-12-03 |
+| Fecha de la última actualización | 2026-12-04 |
 | Plazo de entrega | A más tardar el sábado 5 de diciembre de 2026 a las 6:00 a. m. |
 
 Parámetros de la variante A usados en todos los cálculos: 60 usuarios totales, 15 concurrentes en pico, 1 sede, 99.0 % de disponibilidad mensual, tope de $45.000.000 el primer año, IVA 19 % al final (Anexo D) y TRM de $4.000 por dólar.
@@ -62,6 +62,7 @@ Parámetros de la variante A usados en todos los cálculos: 60 usuarios totales,
 | Fecha | Qué hice ese día | Commits |
 |---|---|---|
 | 2026-12-03 | Leí la rúbrica, verifiqué normas, licencias y precios; construí A1 a A6; agregué el ítem E13 (capacitación) para que A6 y el presupuesto del Producto 2 sumen lo mismo | `88f9c50`, `656e705`, `2c45023` y el commit de coherencia con el Producto 2 |
+| 2026-12-04 | Corregí la coma decimal en A2 y A5 | `b96076c` |
 
 Regla: commits en al menos 2 días distintos entre la publicación de la guía (sábado 21 de noviembre de 2026) y la entrega, con un mínimo de 3 commits por producto.
 
@@ -96,4 +97,4 @@ Declaro que este producto es de mi autoría, que lo elaboré reutilizando y ajus
 
 Declaro además que no incluí datos personales reales ni documentos reales de terceros en este repositorio público.
 
-Usuario de GitHub: @joanvargas130204 · Fecha: 2026-12-03
+Usuario de GitHub: @joanvargas130204 · Fecha: 2026-12-04
