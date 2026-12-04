@@ -59,7 +59,7 @@ Se recomienda **Vultr High Performance**: es la mejor posición ponderada (4,91 
 | Xiaomi Redmi Pad 2 11" | 4 GB, 128 GB, Wi-Fi, 2,5K (2560 × 1600), garantía 12 meses; $749.030 | https://www.alkosto.com/tablet-redmi-11-pulgadas-pad-2-128gb-wifi-gris/p/6932554444525 | 2026-12-03 |
 | Lenovo Idea Tab 11" | 8 GB, 128 GB, Wi-Fi, 2,5K (2560 × 1600); $949.070; la garantía no aparece en la ficha del comercio | https://www.alkosto.com/tablet-lenovo-11-pulgadas-idea-tab-8gb-128gb-wifi-gris/p/198157015135 | 2026-12-03 |
 
-Los precios son de campaña (el comercio muestra descuentos sobre un precio de lista) y la página no los entregó en texto completo en mi consulta de la ficha; los tomé de la información publicada por el comercio en los resultados de búsqueda del 2026-12-03. Deben confirmarse al comprar. La resolución de la Samsung (1920 × 1200) y de las otras se tomó de las fichas del comercio; la de la Lenovo, de un listado de otro vendedor (Falabella).
+Los precios son de campaña (el comercio muestra descuentos sobre un precio de lista) y la página no los entregó en texto completo en mi consulta de la ficha; los tomé de la información publicada por el comercio en los resultados de búsqueda del 2026-12-03. Deben confirmarse al comprar. Las resoluciones de pantalla (Samsung 1920 × 1200; Redmi y Lenovo 2560 × 1600) no pude confirmarlas en la ficha completa del comercio; son datos a verificar antes de comprar y afectan solo el criterio «Pantalla» de la matriz.
 
 ### Matriz ponderada (5 criterios, pesos 30 + 20 + 15 + 15 + 20 = 100 %)
 
