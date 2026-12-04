@@ -40,7 +40,7 @@ La figura 1 es el diagrama de despliegue propio de esta propuesta, adaptado del 
 
 ## 5. Dimensionamiento (condiciones técnicas de A5)
 
-23 procesos PHP simultáneos, unas 115 peticiones por segundo en el pico, 13 GB de datos al inicio con crecimiento de 2,05 GB al año, 60 Mb/s de ancho de banda en el pico, caída máxima de 432 minutos al mes, RPO de 24 h y RTO de 4 h, y cuatro tablets (tres puestos más 10 % de reserva, redondeado hacia arriba). El VPS de 2 vCPU, 4 GB y 100 GB cubre estas cifras con holgura de disco.
+23 procesos PHP simultáneos, capacidad de 115 peticiones por segundo frente a las 50 exigidas por RNF-004, 13 GB de datos al inicio con crecimiento de 2,05 GB al año, 60 Mb/s de ancho de banda en el pico, caída máxima de 432 minutos al mes, RPO de 24 h y RTO de 4 h, y cuatro tablets (tres puestos más 10 % de reserva, redondeado hacia arriba). El VPS de 2 vCPU, 4 GB y 100 GB cubre estas cifras con holgura de disco.
 
 ## 6. Alternativas y decisiones (resumen de B1)
 
